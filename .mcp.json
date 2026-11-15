@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tensorust-dev": {
+      "url": "https://mcp.tensorust.com/mcp"
+    }
+  }
+}

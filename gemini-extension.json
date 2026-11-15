@@ -1,0 +1,23 @@
+{
+  "name": "tensorust-dev",
+  "version": "1.0.0",
+  "description": "Dated, source-linked LLM API prices for 141 models from 10 providers, GPU rental prices, real crates.io downloads, Cargo.lock and crate advisory checks, service uptime and free dev tools. Free tier, no key.",
+  "mcpServers": {
+    "tensorust-dev": {
+      "httpUrl": "https://mcp.tensorust.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${TENSORUST_KEY}"
+      },
+      "timeout": 120000
+    }
+  },
+  "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "Tensorust key (optional)",
+      "description": "Optional tdk_... Pro or Business key for the history, audit and research tools (https://tensorust.com/developers/). Press Enter to skip: the free tools need no key.",
+      "envVar": "TENSORUST_KEY",
+      "sensitive": true
+    }
+  ]
+}

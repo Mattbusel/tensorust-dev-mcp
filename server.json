@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tensorust/mcp",
+  "title": "Tensorust",
+  "description": "Dated LLM and GPU prices, real crates.io downloads, Cargo.lock audits, research, free dev tools",
+  "websiteUrl": "https://tensorust.com/developers/",
+  "version": "1.1.0",
+  "icons": [
+    {
+      "src": "https://tensorust.com/img/v2/mascot-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tensorust.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. 'Bearer tdk_...' Tensorust Pro or Business key for the history, audit and research tools (without one they take an x402 payment per call). The free tools need nothing.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
